@@ -1,0 +1,7 @@
+[workspace]
+
+members = ["bins/evm", "crates/env_core", "crates/evm_core", "crates/primitives"]
+
+
+[workspace.dependencies]
+alloy = "1.0.41"
